@@ -13,24 +13,25 @@ A Python script that automatically organizes files into folders based on their f
 
 - Python 3
 
-## Future Improvements
+## How to Run
 
+- Place the files you want to organize in the project folder.
+- Change file_path to your project folders path
+- Run the script:
 
-- Support PDF, DOCX, and XLSX files.
-- Make extension matching case-insensitive.
-- Use pathlib instead of string path concatenation.
-- Replace multiple if statements with a dictionary lookup.
-- Add logging.
-
-## Before running the script
+## Example
+### Before Running The Script
+```text
 automatic file sorter/
 │
 ├── as.csv
 ├── cake.jpeg
-├── sunflower.jpg
-├── file.tx
+├── sunflower.jpeg
+├── file.txt
+```
 
-## After running the Script
+### After Running The Script
+```text
 automatic file sorter/
 │
 ├── Automatic_file_sorter.py
@@ -41,3 +42,12 @@ automatic file sorter/
 └── image files/
     └── cake.jepg
     └── sunflower.jepg
+```
+
+## Future Improvements
+
+- Support PDF, DOCX, and XLSX files.
+- Make extension matching case-insensitive.
+- Use pathlib instead of string path concatenation.
+- Replace multiple if statements with a dictionary lookup.
+- Add logging.
